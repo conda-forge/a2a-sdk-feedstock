@@ -3,7 +3,7 @@ schema_version: 1
 
 context:
   name: a2a-sdk
-  version: "1.4.0"
+  version: "1.4.1"
   python_check_max: '3.14'
 
 package:
@@ -12,7 +12,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/a2a_sdk-${{ version }}.tar.gz
-  sha256: 14f642a58374badc9054b668fd9bc0915eb4a60454a35854de7712f852e45770
+  sha256: 46b43ed5610e6aa5b6a927404d88ab1c3d90a366a222f6bf98210351c6834fa6
 
 build:
   number: 0
